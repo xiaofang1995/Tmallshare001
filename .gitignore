@@ -1,0 +1,72 @@
+# Dependencies
+node_modules/
+
+# Unfinished or local-only app modules
+App4_Competitor_Monitor/
+App5_Viomi_Omnichannel/
+App6_Data_Report*/
+check.cjs
+cleaner.cjs
+AA_Central_Control/git_backup.cjs
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+
+# Shared runtime data: keep code, ignore private/local files
+00_Shared_Database/*
+!00_Shared_Database/
+!00_Shared_Database/*.cjs
+!00_Shared_Database/*.md
+00_Shared_Profiles/
+00_Shared_Downloads/
+
+# Databases and browser state
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+*-wal
+*-shm
+Cookies
+Cookies-journal
+Local State
+Preferences
+Secure Preferences
+Session Storage/
+Local Storage/
+IndexedDB/
+
+# Business data and generated exports
+*.csv
+*.xls
+*.xlsx
+*.zip
+temp_*.zip
+wxt_download_center_*.txt
+wxt_download_center_*.png
+high_intent_clients_v3.csv
+App2_Tmall_Data/modules/syj_cache.json
+TmallDataCenter_Latest.zip
+
+# Logs, diagnostics, and reports
+*.log
+git_backup_auto.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+playwright-report/
+test-results/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
